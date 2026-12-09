@@ -1,20 +1,20 @@
 {
-  "name": "eyecite",
-  "package": "eyecite",
-  "version": "1.0.0",
-  "title": "مكتبة eyecite — مكتبة eyecite للغة APL للغة APL",
-  "description": "مكتبة eyecite للغة APL. كلمات عربية للغة APL تلف حزمة eyecite.",
-  "entry": "eyecite_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "eyecite"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "eyecite"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-eyecite"
+ "name": "eyecite",
+ "package": "eyecite",
+ "version": "1.0.0",
+ "title": "مكتبة eyecite للغة APL",
+ "description": "مكتبة eyecite للغة APL. كلمات عربية للغة APL تلف حزمة eyecite.",
+ "entry": "eyecite_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "eyecite"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "eyecite"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-eyecite"
 }
